@@ -1,1 +1,1 @@
-Home
+# Remove BG API KEY
