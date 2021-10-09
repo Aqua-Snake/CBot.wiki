@@ -1,1 +1,0 @@
-### Remove BG API KEY
