@@ -7,7 +7,9 @@
 
 4.Copy the API Key by clicking the Show button.
 * To make it faster, I will tell you on WhatApp, not heroku.
+
 5.Enter WhatsApp and type:
+
 * .setvar REMOVE_BG_API_KEY:api key
 
 * Paste the copied API key where it says api key . If all the steps are correct, you can use it easily.
